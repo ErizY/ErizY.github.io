@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Eriz Yusuf | Python and data</title>
-<meta name="description" content="Eriz Yusuf builds data dashboards in Python, from satellite maps of the boreal forest to Twitch viewing figures.">
-<meta property="og:title" content="Eriz Yusuf | Python and data">
-<meta property="og:description" content="Data dashboards in Python, from satellite maps to Twitch viewing figures.">
+<title>Eriz Yusuf | IT support, Python and data</title>
+<meta name="description" content="Eriz Yusuf works on IT support tools and Python data projects, from Windows fault checks to satellite maps of the boreal forest.">
+<meta property="og:title" content="Eriz Yusuf | IT support, Python and data">
+<meta property="og:description" content="Windows support tools, satellite maps and data dashboards.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://erizy.github.io/">
 <meta property="og:image" content="https://erizy.github.io/images/share.jpg">
@@ -19,23 +19,23 @@
 <body>
 <a class="skip" href="#work">Skip to projects</a>
 
-<header class="hero">
-  <nav aria-label="Main">
-    <a href="#work">Projects</a>
-    <a href="#background">Background</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<nav aria-label="Main">
+  <a href="#work">Projects</a>
+  <a href="#support">IT support</a>
+  <a href="#background">Background</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header class="hero" id="top">
   <div class="intro">
     <h1>Eriz Yusuf</h1>
     <div>
-      <p>I use Python to turn large, messy data into maps and dashboards people can explore.</p>
+      <p>I fix IT problems, and use Python to turn messy data into maps and dashboards.</p>
       <a class="button" href="images/Eriz_Yusuf_CV.pdf">Read my CV (PDF)</a>
     </div>
   </div>
   <div class="map">
     <img src="images/boreal-2400.webp" srcset="images/boreal-1200.webp 1200w, images/boreal-2400.webp 2400w" sizes="(max-width: 700px) 170vw, 100vw" width="2400" height="1108" fetchpriority="high" alt="Satellite map of the northern hemisphere with the boreal forest in red, running across Alaska, Canada, Scandinavia and Russia.">
-    <canvas id="scan" width="96" height="44" aria-hidden="true"></canvas>
-    <svg class="edge" viewBox="0 0 96 6" preserveAspectRatio="none" aria-hidden="true"><path d="M0 6V3h7v1h5V2h9v2h4v1h11V3h6V1h8v2h5v2h12V4h4V2h10v1h5v2h6V3h4v3z"/></svg>
   </div>
 </header>
 
@@ -55,7 +55,47 @@
     <p class="credit">Map: Alan McFetridge, Eriz Yusuf, Mohammed Mazy, European Space Agency and the Centre of Ecological Philosophy, © 2022.</p>
   </section>
 
-  <section class="project twitch">
+  <section id="support" class="support">
+    <div class="head">
+      <h2>IT support</h2>
+      <p>Two projects about finding faults quickly and explaining the fix clearly.</p>
+    </div>
+    <div class="tool">
+      <div class="text">
+        <h3>Windows Support Toolkit</h3>
+        <p>PowerShell commands that check a PC for full disks, missed updates and connection faults, then save a report to attach to a ticket.</p>
+        <p>The network check starts at the PC and works outwards, so the first problem it finds is usually the cause.</p>
+        <p><a href="https://github.com/ErizY/windows-support-toolkit">See the toolkit on GitHub</a></p>
+      </div>
+      <div class="net" id="net">
+        <p class="label" id="fault-label">Break something and see what it finds</p>
+        <div class="faults" id="faults" role="group" aria-labelledby="fault-label" hidden></div>
+        <ol class="path" id="path">
+          <li><b>Address</b><span>Wi-Fi: 192.168.1.20</span></li>
+          <li><b>Router</b><span>192.168.1.1 replied</span></li>
+          <li><b>Internet</b><span>Reached 1.1.1.1 on port 443</span></li>
+          <li><b>DNS</b><span>Found www.microsoft.com</span></li>
+        </ol>
+        <p class="advice" id="advice" role="status">All four checks pass.</p>
+      </div>
+    </div>
+    <div class="guides">
+      <div class="text">
+        <h3>IT Support Knowledge Base</h3>
+        <p>Twelve short guides to common Windows and Microsoft 365 problems. Each one starts with the questions to ask and says when to pass it on.</p>
+        <p><a href="https://github.com/ErizY/it-support-knowledge-base">Browse all the guides</a></p>
+      </div>
+      <ul>
+        <li><a href="https://github.com/ErizY/it-support-knowledge-base/blob/main/guides/no-internet.md">Connected, but no internet</a></li>
+        <li><a href="https://github.com/ErizY/it-support-knowledge-base/blob/main/guides/account-locked.md">The account is locked</a></li>
+        <li><a href="https://github.com/ErizY/it-support-knowledge-base/blob/main/guides/new-phone-mfa.md">New phone, and MFA no longer works</a></li>
+        <li><a href="https://github.com/ErizY/it-support-knowledge-base/blob/main/guides/phishing.md">A suspicious email</a></li>
+        <li><a href="https://github.com/ErizY/it-support-knowledge-base/blob/main/guides/printer-offline.md">The printer shows as offline</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="project twitch" data-nav="#work">
     <div class="text">
       <h2>Twitch statistics</h2>
       <p>My final-year university project: a dashboard showing what people watch on Twitch. I cleaned the data, then built the charts in Streamlit.</p>
@@ -79,7 +119,7 @@
     </figure>
   </section>
 
-  <section class="project">
+  <section class="project" data-nav="#work">
     <div class="text">
       <h2>Python scripts</h2>
       <p>More than twenty small programs: a sudoku solver, blackjack, Pong, a password generator, a currency converter, and the classic sorting and searching algorithms.</p>
