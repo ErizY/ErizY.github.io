@@ -119,7 +119,7 @@ footer h2{font-size:1.25rem;letter-spacing:0;font-stretch:100%}
 @supports (animation-timeline:view()){
   @media(prefers-reduced-motion:no-preference){
     .map img{animation:sweep 2.4s cubic-bezier(.4,.1,.2,1) backwards,drift linear both;animation-timeline:auto,view();animation-range:normal,exit}
-    .facts,.support,.twitch figure,.game,.cols>div{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry min(100%,420px)}
+    .facts,.twitch figure,.game,.cols>div{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry min(100%,420px)}
     .bars li::after{animation:grow linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
   }
 }
