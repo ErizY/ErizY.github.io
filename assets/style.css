@@ -31,6 +31,8 @@ h1{font-size:clamp(3rem,9.4vw,9.4rem);line-height:.88;letter-spacing:-.045em}
 .intro p{font-size:1.25rem;line-height:1.4;max-width:30ch;margin-bottom:22px}
 .button{display:inline-block;background:#fff;color:#000;padding:13px 24px;border-radius:99px;font-weight:650;text-decoration:none;transition:background .3s,transform .4s var(--ease)}
 .button:hover{background:var(--glow);color:#000;transform:translateY(-2px)}
+.intro .cvs{display:flex;flex-wrap:wrap;gap:10px;margin:0;max-width:none;font-size:1.125rem}
+.quiet{background:rgb(255 255 255/.16);color:#fff}
 .map{overflow:hidden}
 .map img{display:block;width:100%;height:auto;--sweep:130%;-webkit-mask:linear-gradient(105deg,#000 calc(var(--sweep) - 30%),transparent var(--sweep));mask:linear-gradient(105deg,#000 calc(var(--sweep) - 30%),transparent var(--sweep));animation:sweep 2.4s cubic-bezier(.4,.1,.2,1) backwards}
 @keyframes sweep{from{--sweep:0%}}
