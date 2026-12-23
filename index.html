@@ -1,104 +1,134 @@
-<!DOCTYPE HTML>
-<!--
-	Solid State by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title></title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eriz Yusuf | Python and data</title>
+<meta name="description" content="Eriz Yusuf builds data dashboards in Python, from satellite maps of the boreal forest to Twitch viewing figures.">
+<meta property="og:title" content="Eriz Yusuf | Python and data">
+<meta property="og:description" content="Data dashboards in Python, from satellite maps to Twitch viewing figures.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://erizy.github.io/">
+<meta property="og:image" content="https://erizy.github.io/images/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%23d7331a' d='M0 0h8v8H0z'/%3E%3Cpath fill='%23fff' d='M2 1h4v1H3v1h2v1H3v2h3v1H2z'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
 
-		<!-- Page Wrapper -->
-			<div id="page-wrapper">
+<header class="hero">
+  <nav aria-label="Main">
+    <a href="#work">Projects</a>
+    <a href="#background">Background</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="intro">
+    <h1>Eriz Yusuf</h1>
+    <div>
+      <p>I use Python to turn large, messy data into maps and dashboards people can explore.</p>
+      <a class="button" href="images/Eriz_Yusuf_CV.pdf">Read my CV (PDF)</a>
+    </div>
+  </div>
+  <div class="map">
+    <img src="images/boreal-2400.webp" srcset="images/boreal-1200.webp 1200w, images/boreal-2400.webp 2400w" sizes="(max-width: 700px) 170vw, 100vw" width="2400" height="1108" fetchpriority="high" alt="Satellite map of the northern hemisphere with the boreal forest in red, running across Alaska, Canada, Scandinavia and Russia.">
+    <canvas id="scan" width="96" height="44" aria-hidden="true"></canvas>
+    <svg class="edge" viewBox="0 0 96 6" preserveAspectRatio="none" aria-hidden="true"><path d="M0 6V3h7v1h5V2h9v2h4v1h11V3h6V1h8v2h5v2h12V4h4V2h10v1h5v2h6V3h4v3z"/></svg>
+  </div>
+</header>
 
-				<!-- Header -->
-					<header id="header" class="alt">
-						<h1><a href="index.html">Eriz Yusuf Portfolio</a></h1>
-						
-						
-						<nav>
-						</nav>
-					</header>
+<main>
+  <section id="work" class="project">
+    <div class="text">
+      <h2>Exploring the boreal forest</h2>
+      <p>The map above comes from this project: a public website about wildfire in the northern forests, built from NASA and European Space Agency satellite data.</p>
+      <p>I made it with Mohammed Mazy while we worked at Alan McFetridge Photography. I extracted and analysed the data, and helped build the site.</p>
+      <p><a href="https://github.com/cep-team/eo-website">See the code on GitHub</a></p>
+    </div>
+    <dl class="facts">
+      <div><dt>Forest area</dt><dd>17 million km²</dd></div>
+      <div><dt>Data</dt><dd>MODIS, Landsat, Sentinel-1, Sentinel-5</dd></div>
+      <div><dt>Built with</dt><dd>Python, Streamlit, Plotly, Google Earth Engine</dd></div>
+    </dl>
+    <p class="credit">Map: Alan McFetridge, Eriz Yusuf, Mohammed Mazy, European Space Agency and the Centre of Ecological Philosophy, © 2022.</p>
+  </section>
 
-				
-				<!-- Banner -->
-					<section id="banner">
-						<div class="inner">
-							<h2>Eriz Yusuf Portfolio</h2>
-						</div>
-					</section>
-					<ul class="contact">
+  <section class="project twitch">
+    <div class="text">
+      <h2>Twitch statistics</h2>
+      <p>My final-year university project: a dashboard showing what people watch on Twitch. I cleaned the data, then built the charts in Streamlit.</p>
+      <p>It laid the foundations for the data work I have done since.</p>
+      <p><a href="https://erizy-twitch-statistics-final-year-project-home-12dsix.streamlit.app/">Open the dashboard</a> or <a href="https://github.com/ErizY/Twitch_statistics_Final_year_Project">see the code</a></p>
+    </div>
+    <figure>
+      <figcaption>Peak viewers by game, share of the top ten</figcaption>
+      <ol class="bars">
+        <li style="--v:24.1"><span>League of Legends</span><b>24.1%</b></li>
+        <li style="--v:13.1"><span>Minecraft</span><b>13.1%</b></li>
+        <li style="--v:12.9"><span>Counter-Strike: GO</span><b>12.9%</b></li>
+        <li style="--v:10.3"><span>Just Chatting</span><b>10.3%</b></li>
+        <li style="--v:9.18"><span>VALORANT</span><b>9.2%</b></li>
+        <li style="--v:7.96"><span>Dota 2</span><b>8.0%</b></li>
+        <li style="--v:7.85"><span>Fortnite</span><b>7.9%</b></li>
+        <li style="--v:5.57"><span>Grand Theft Auto V</span><b>5.6%</b></li>
+        <li style="--v:4.74"><span>Call of Duty: Warzone</span><b>4.7%</b></li>
+        <li style="--v:4.29"><span>Apex Legends</span><b>4.3%</b></li>
+      </ol>
+    </figure>
+  </section>
 
-						<li class="icon solid fa-envelope"><a href="#">eriz.yuusf@outlook.com</a></li>
-						<li class="icon brands fa-linkedin"><a href="https://www.linkedin.com/in/erizyusuf/" target="_blank" rel="noopener noreferrer">Find me at Eriz Yusuf on linkedin</a></li>
-						<li class="icon solid fa-file"><a href="images/Eriz_Yusuf_CV.pdf" target="_blank">Click here to open my resume in a new tab</a></li>
+  <section class="project">
+    <div class="text">
+      <h2>Python scripts</h2>
+      <p>More than twenty small programs: a sudoku solver, blackjack, Pong, a password generator, a currency converter, and the classic sorting and searching algorithms.</p>
+      <p>One of them is a number guessing game. This version runs in your browser.</p>
+      <p><a href="https://github.com/ErizY/Python_Fun_scripts">Browse the scripts on GitHub</a></p>
+    </div>
+    <div class="game" id="game" hidden>
+      <p id="say" role="status">Pick a number between 1 and 10.</p>
+      <div class="keys" id="keys" role="group" aria-label="Your guess"></div>
+      <p class="score"><span id="tries">0 guesses</span><span id="best">No best score yet</span><button id="again" type="button">New game</button></p>
+    </div>
+  </section>
 
-					</ul>
-					
+  <section id="background" class="background">
+    <h2>Background</h2>
+    <div class="cols">
+      <div>
+        <h3>Work</h3>
+        <ul>
+          <li><strong>Data Scientist / Python Developer</strong>Alan McFetridge Photography, 2022</li>
+          <li><strong>Weekend IT Technician</strong>ASKI Charity, 2021 to 2022</li>
+          <li><strong>Volunteer Car Engineer and Mentor</strong>Robert Levy Foundation, 2018 to 2023</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Education</h3>
+        <ul>
+          <li><strong>BSc Computing, 1:1</strong>University of Greenwich, 2018 to 2021</li>
+          <li><strong>Cyber Security, Level 1</strong>Twin Group, 2024</li>
+          <li><strong>Structured Cabling Fundamentals</strong>Udemy, 2023</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Tools</h3>
+        <ul>
+          <li><strong>Python</strong>Pandas, Plotly, Matplotlib, Folium, Streamlit</li>
+          <li><strong>Data</strong>SQL (Oracle, MySQL), Excel, Google Earth Engine</li>
+          <li><strong>Web</strong>HTML, CSS, some JavaScript</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
 
-				<!-- Wrapper -->
-					<section id="wrapper">
-
-						<!-- One -->
-							<section id="one" class="wrapper spotlight style1">
-								<div class="inner">
-									<a href="#" class="image"><img src="images/boreal.jpeg" alt="" /></a>
-									<div class="content">
-										<h2 class="major">The Boreal Forrest</h2>
-										<p>This project was created by me and Mohammed Mazy whilst we were working at Alan Mcfetridge photography. This website was created using python. The libraries included are Streamlit, plotly and google earth engine.</p>
-										<a href="https://github.com/cep-team/eo-website" class="special">Learn more</a>
-									</div>
-								</div>
-							</section>
-
-						<!-- Two -->
-							<section id="two" class="wrapper alt spotlight style2">
-								<div class="inner">
-									<a href="#" class="image"><img src="images/Twitch_dashboard.jpg" alt="" /></a>
-									<div class="content">
-										<h2 class="major">Twitch Statisitcs from streamlit dashboard</h2>
-										<p>This project was created during my final year at university , This project consisted of data cleaning data visualisation. This was the foudations for the skills i use in my daily work life</p>
-										<a href="https://erizy-twitch-statistics-final-year-project-home-12dsix.streamlit.app/" class="special">Learn more</a>
-									</div>
-								</div>
-							</section>
-
-							<!-- Three -->
-							<section id="two" class="wrapper alt spotlight style3">
-								<div class="inner">
-									<div class="content">
-										<h2 class="major">Python Scripts</h2>
-										<p>This is a collection of python scripts that show a variaty  of fundemental python techniques scripts have various uses</p>
-										<a href="https://github.com/ErizY/Python_Fun_scripts" class="special">Learn more</a>
-									</div>
-								</div>
-							</section>
-				<!-- Footer -->
-					<section id="footer">
-						<div class="inner">
-							
-							
-							<ul class="copyright">
-
-							</ul>
-						</div>
-					</section>
-
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+<footer id="contact">
+  <h2>Get in touch</h2>
+  <p class="mail"><a href="mailto:eriz.yusuf@outlook.com">eriz.yusuf@outlook.com</a></p>
+  <p class="links"><a href="https://www.linkedin.com/in/erizyusuf/">LinkedIn</a><a href="https://github.com/ErizY">GitHub</a><a href="images/Eriz_Yusuf_CV.pdf">CV (PDF)</a></p>
+</footer>
+<script src="assets/site.js"></script>
+</body>
 </html>
