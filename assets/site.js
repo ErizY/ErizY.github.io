@@ -1,3 +1,33 @@
+// Home page: sort the shops by provider to show that six outages are one fault.
+(() => {
+  const list = document.getElementById('shops');
+  if (!list) return;
+  const shops = [...list.children], button = document.getElementById('group'), ask = document.getElementById('ask');
+  const question = ask.textContent;
+  let grouped = false;
+  const place = (li, y) => { li.style.transform = `translateY(${y}px)`; };
+  button.onclick = () => {
+    grouped = !grouped;
+    list.querySelectorAll('.provider').forEach(li => li.remove());
+    if (grouped) {
+      let y = 0;
+      for (const p of ['A', 'B', 'C']) {
+        const title = document.createElement('li');
+        title.className = 'provider';
+        title.textContent = `Provider ${p}`;
+        place(title, y);
+        y += 20;
+        list.append(title);
+        for (const li of shops) if (li.dataset.p === p) { place(li, y); y += 16; }
+        y += 6;
+      }
+    } else shops.forEach(li => { li.style.transform = ''; });
+    ask.textContent = grouped ? 'They all use Provider B. That’s one call to the provider, not six calls to shops.' : question;
+    button.textContent = grouped ? 'Back to A to Z' : 'Group by provider';
+  };
+  button.hidden = false;
+})();
+
 // Network check demo. The results match Test-NetworkHealth in the toolkit.
 (() => {
   if (!document.getElementById('path')) return;

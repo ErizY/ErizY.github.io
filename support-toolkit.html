@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows Support Toolkit | Eriz Yusuf</title>
+<meta name="description" content="PowerShell checks by Eriz Yusuf that find common Windows and network faults and save a report for the ticket.">
+<link rel="canonical" href="https://erizy.github.io/support-toolkit.html">
+<meta property="og:title" content="Windows Support Toolkit | Eriz Yusuf">
+<meta property="og:description" content="PowerShell checks by Eriz Yusuf that find common Windows and network faults and save a report for the ticket.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://erizy.github.io/support-toolkit.html">
+<meta property="og:image" content="https://erizy.github.io/images/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#e6eeea">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%23c42a12' d='M0 0h8v8H0z'/%3E%3Cpath fill='%23fff' d='M2 1h4v1H3v1h2v1H3v2h3v1H2z'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css?v=6">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+  <a class="name" href="./">Eriz Yusuf</a>
+  <nav aria-label="Main">
+    <a href="./#work">Projects</a>
+    <a href="about.html">About</a>
+    <a href="images/Eriz_Yusuf_CV.pdf?v=2026">CV</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="main" class="project">
+<div class="head wrap">
+  <h1>Windows Support Toolkit</h1>
+  <p>PowerShell checks that find what’s wrong with a PC and save a report for the ticket.</p>
+  <p class="actions"><a class="button" href="https://github.com/ErizY/windows-support-toolkit">See it on GitHub</a></p>
+</div>
+<div class="wrap story">
+  <section>
+    <h2>Find the first fault</h2>
+    <div>
+      <p>When a connection breaks, everything after the break fails too. The network check starts at the PC and works outwards, so the first problem it finds is usually the cause.</p>
+      <div class="net">
+        <p class="label" id="fault-label">Break something and see what it finds</p>
+        <div class="faults" id="faults" role="group" aria-labelledby="fault-label" hidden></div>
+        <ol class="path" id="path">
+          <li><b>Address</b><span>Wi-Fi: 192.168.1.20</span></li>
+          <li><b>Router</b><span>192.168.1.1 replied</span></li>
+          <li><b>Internet</b><span>Reached 1.1.1.1 on port 443</span></li>
+          <li><b>DNS</b><span>Found www.microsoft.com</span></li>
+        </ol>
+        <p class="advice" id="advice" role="status">All four checks pass.</p>
+      </div>
+    </div>
+  </section>
+</div>
+<figure class="wrap"><span class="shot" style="view-transition-name:toolkit"><img src="images/toolkit.webp" width="1000" height="660" alt="Report with one problem and two warnings: DNS could not find a website, drive C has 11.9% free, and the PC has run for 22.6 days without a restart."></span><figcaption>An example report with made-up results. The worst comes first, with what to do about it.</figcaption></figure>
+<div class="wrap story">
+  <section>
+    <h2>What it checks</h2>
+    <p>Disk space, memory, overdue restarts, Windows updates, the network and what starts at sign-in. The checks only read information, so they’re safe to run on someone’s PC.</p>
+  </section>
+  <section>
+    <h2>How it’s tested</h2>
+    <p>The tests swap in fake results, so a full disk or a DNS failure can be tested on a healthy PC. GitHub runs them in both versions of PowerShell, then runs the toolkit on a real Windows machine.</p>
+  </section>
+  <section>
+    <h2>Guides for the fix</h2>
+    <div>
+      <p>The toolkit finds the fault. My <a href="https://github.com/ErizY/it-support-knowledge-base">knowledge base</a> explains the fix, starting with the questions to ask.</p>
+      <ul class="guides">
+        <li><a href="https://github.com/ErizY/it-support-knowledge-base/blob/main/guides/no-internet.md">Connected, but no internet</a></li>
+        <li><a href="https://github.com/ErizY/it-support-knowledge-base/blob/main/guides/account-locked.md">The account is locked</a></li>
+        <li><a href="https://github.com/ErizY/it-support-knowledge-base/blob/main/guides/new-phone-mfa.md">New phone, and MFA no longer works</a></li>
+        <li><a href="https://github.com/ErizY/it-support-knowledge-base/blob/main/guides/phishing.md">A suspicious email</a></li>
+        <li><a href="https://github.com/ErizY/it-support-knowledge-base/blob/main/guides/printer-offline.md">The printer shows as offline</a></li>
+      </ul>
+    </div>
+  </section>
+</div>
+<p class="wrap next"><a href="boreal-forest.html"><span>Next project</span> Exploring the boreal forest</a></p>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <p class="mail"><a href="mailto:eriz.yusuf@outlook.com">eriz.yusuf@outlook.com</a></p>
+    <p class="links"><a href="https://www.linkedin.com/in/erizyusuf/">LinkedIn</a><a href="https://github.com/ErizY">GitHub</a><a href="images/Eriz_Yusuf_CV.pdf?v=2026">CV (PDF)</a><a href="images/Eriz_Yusuf_CV_ES.pdf" hreflang="es" lang="es">CV en español (PDF)</a></p>
+  </div>
+</footer>
+<script src="assets/site.js?v=6"></script>
+</body>
+</html>

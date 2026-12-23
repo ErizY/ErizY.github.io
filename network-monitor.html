@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop network monitor | Eriz Yusuf</title>
+<meta name="description" content="A dashboard by Eriz Yusuf that reads Cisco Meraki networks, groups shop outages by cause and says what to do next.">
+<link rel="canonical" href="https://erizy.github.io/network-monitor.html">
+<meta property="og:title" content="Shop network monitor | Eriz Yusuf">
+<meta property="og:description" content="A dashboard by Eriz Yusuf that reads Cisco Meraki networks, groups shop outages by cause and says what to do next.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://erizy.github.io/network-monitor.html">
+<meta property="og:image" content="https://erizy.github.io/images/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#e6eeea">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%23c42a12' d='M0 0h8v8H0z'/%3E%3Cpath fill='%23fff' d='M2 1h4v1H3v1h2v1H3v2h3v1H2z'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css?v=6">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+  <a class="name" href="./">Eriz Yusuf</a>
+  <nav aria-label="Main">
+    <a href="./#work">Projects</a>
+    <a href="about.html">About</a>
+    <a href="images/Eriz_Yusuf_CV.pdf?v=2026">CV</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="main" class="project">
+<div class="head wrap">
+  <h1>Shop network monitor</h1>
+  <p>Shows which shops are offline, spots when they share a cause and says what to do next.</p>
+  <p class="actions"><a class="button" href="https://eriz-shop-network-monitor.streamlit.app/">Open the live demo</a><a class="button quiet" href="https://github.com/ErizY/shop-network-monitor">See the code</a></p>
+</div>
+<figure class="wrap"><span class="shot" style="view-transition-name:monitor"><img src="images/monitor.webp" width="1600" height="1000" alt="Dashboard reading: Provider B fault, 6 shops offline. Next step: raise one fault with the provider for all the shops."></span><figcaption>The demo’s 24 bookshops, providers and outages are made up.</figcaption></figure>
+<div class="wrap story">
+  <section>
+    <h2>The problem</h2>
+    <p>When six shops go offline, a status page shows six red dots. Someone still has to notice that all six use the same internet provider. Until they do, six shops get asked to restart a router that isn’t broken.</p>
+  </section>
+  <section>
+    <h2>How it decides</h2>
+    <dl class="rules">
+      <div><dt>Two missed checks in a row</dt><dd>Counts as an outage. One missed check is often just a blip.</dd></div>
+      <div><dt>Three shops on one provider, within 15 minutes</dt><dd>A provider fault. One call to the provider replaces a call to every shop.</dd></div>
+      <div><dt>A shop’s third outage in seven days</dt><dd>A repeat fault. Restarting the router isn’t fixing it.</dd></div>
+      <div><dt>Anything else</dt><dd>A single shop fault. Start with the power and the router lights.</dd></div>
+    </dl>
+  </section>
+  <section>
+    <h2>How it works</h2>
+    <p>A collector reads the state of each network from the Cisco Meraki Dashboard API every five minutes and saves it to a database. It can only read, never change a setting. The dashboard is written in Python with Streamlit.</p>
+    <p>So far the Meraki part has been tested against a stand-in for the API, not a live network.</p>
+    <p>I also wrote up the demo’s outage as an <a href="https://github.com/ErizY/shop-network-monitor/blob/main/docs/incident-report.md">example incident report</a>.</p>
+  </section>
+</div>
+<p class="wrap next"><a href="support-toolkit.html"><span>Next project</span> Windows Support Toolkit</a></p>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <p class="mail"><a href="mailto:eriz.yusuf@outlook.com">eriz.yusuf@outlook.com</a></p>
+    <p class="links"><a href="https://www.linkedin.com/in/erizyusuf/">LinkedIn</a><a href="https://github.com/ErizY">GitHub</a><a href="images/Eriz_Yusuf_CV.pdf?v=2026">CV (PDF)</a><a href="images/Eriz_Yusuf_CV_ES.pdf" hreflang="es" lang="es">CV en español (PDF)</a></p>
+  </div>
+</footer>
+<script src="assets/site.js?v=6"></script>
+</body>
+</html>
