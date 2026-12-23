@@ -1,3 +1,25 @@
+// CV page: swap between English and Spanish. cv.html#es opens in Spanish.
+(() => {
+  const box = document.getElementById('switch');
+  if (!box) return;
+  const show = lang => {
+    for (const b of box.children) {
+      b.setAttribute('aria-pressed', b.dataset.l === lang);
+      document.getElementById('cv-' + b.dataset.l).hidden = b.dataset.l !== lang;
+    }
+  };
+  const fromAddress = () => show(location.hash === '#es' ? 'es' : 'en');
+  box.onclick = e => {
+    const lang = e.target.dataset.l;
+    if (!lang) return;
+    show(lang);
+    history.replaceState(null, '', lang === 'es' ? '#es' : location.pathname);
+  };
+  addEventListener('hashchange', fromAddress);
+  box.hidden = false;
+  fromAddress();
+})();
+
 // Home page: sort the shops by provider to show that six outages are one fault.
 (() => {
   const list = document.getElementById('shops');

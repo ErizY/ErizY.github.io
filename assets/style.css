@@ -92,6 +92,17 @@ dt{font-weight:650}
 .next a:hover{text-decoration:underline}
 .next span{display:block;font-size:1rem;font-weight:400;font-stretch:100%;letter-spacing:0;color:var(--soft)}
 
+.cvtop{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px 32px;padding-top:clamp(28px,4.5vw,60px)}
+.switch{display:flex;padding:4px;border-radius:8px;background:var(--mist)}
+.switch button{padding:8px 18px;border-radius:5px;background:none;font-weight:600}
+.switch button:hover{text-decoration:underline;text-underline-offset:.2em}
+.switch [aria-pressed=true]{background:var(--ink);color:#fff}
+.cvhead{padding-block:12px 16px}
+.cvhead>p:first-child{font-size:1.3rem;line-height:1.45}
+.cvhead .actions{margin-top:22px}
+.line{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 24px}
+.cv .jobs li>p:not(.when){margin-top:6px}
+
 .net,.game{background:var(--mist);border-radius:4px;padding:clamp(18px,2.6vw,30px);margin-top:20px}
 .label{font-weight:650}
 .faults{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
@@ -141,4 +152,4 @@ footer :focus-visible{outline-color:#8fe0b8}
   .top nav{margin-inline:-7px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}@view-transition{navigation:none}*{transition:none!important}}
-@media print{.do,.actions,.faults,.game,.next,nav{display:none!important}footer{background:none;color:#000}}
+@media print{.do,.actions,.faults,.game,.next,.switch,.top,.cv+footer{display:none!important}footer{background:none;color:#000}}
