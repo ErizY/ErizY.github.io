@@ -5,8 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eriz Yusuf | IT support, Python and data</title>
 <meta name="description" content="Eriz Yusuf supports IT at Kurt Geiger and builds Python data projects, from Windows fault checks to satellite maps of the boreal forest.">
+<link rel="canonical" href="https://erizy.github.io/">
 <meta property="og:title" content="Eriz Yusuf | IT support, Python and data">
-<meta property="og:description" content="Windows support tools, satellite maps and data dashboards.">
+<meta property="og:description" content="Eriz Yusuf supports IT at Kurt Geiger and builds Python data projects, from Windows fault checks to satellite maps of the boreal forest.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://erizy.github.io/">
 <meta property="og:image" content="https://erizy.github.io/images/share.jpg">
@@ -14,19 +15,18 @@
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%23d7331a' d='M0 0h8v8H0z'/%3E%3Cpath fill='%23fff' d='M2 1h4v1H3v1h2v1H3v2h3v1H2z'/%3E%3C/svg%3E">
 <link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=4">
+<link rel="stylesheet" href="assets/style.css?v=5">
 </head>
 <body>
-<a class="skip" href="#work">Skip to projects</a>
-
+<a class="skip" href="#main">Skip to content</a>
 <nav aria-label="Main">
-  <a href="#work">Projects</a>
-  <a href="#support">IT support</a>
-  <a href="#background">Background</a>
-  <a href="#contact">Contact</a>
+  <a href="./" aria-current="page">Home</a>
+  <a href="projects.html">Projects</a>
+  <a href="support.html">IT support</a>
+  <a href="about.html">About</a>
 </nav>
 
-<header class="hero" id="top">
+<header class="hero">
   <div class="intro">
     <h1>Eriz Yusuf</h1>
     <div>
@@ -39,131 +39,13 @@
   </div>
 </header>
 
-<main>
-  <section id="work" class="project">
-    <div class="text">
-      <h2>Exploring the boreal forest</h2>
-      <p>The map above comes from this project: a public website about wildfire in the northern forests, built from NASA and European Space Agency satellite data.</p>
-      <p>I made it with Mohammed Mazy while we worked at Alan McFetridge Photography. I extracted and analysed the data, and helped build the site.</p>
-      <p><a href="https://github.com/cep-team/eo-website">See the code on GitHub</a></p>
-    </div>
-    <dl class="facts">
-      <div><dt>Forest area</dt><dd>17 million km²</dd></div>
-      <div><dt>Data</dt><dd>MODIS, Landsat, Sentinel-1, Sentinel-5</dd></div>
-      <div><dt>Built with</dt><dd>Python, Streamlit, Plotly, Google Earth Engine</dd></div>
-    </dl>
-    <p class="credit">Map: Alan McFetridge, Eriz Yusuf, Mohammed Mazy, European Space Agency and the Centre of Ecological Philosophy, © 2022.</p>
-  </section>
-
-  <section id="support" class="support">
-    <div class="head">
-      <h2>IT support</h2>
-      <p>Two projects about finding faults quickly and explaining the fix clearly.</p>
-    </div>
-    <div class="tool">
-      <div class="text">
-        <h3>Windows Support Toolkit</h3>
-        <p>PowerShell commands that check a PC for full disks, missed updates and connection faults, then save a report to attach to a ticket.</p>
-        <p>The network check starts at the PC and works outwards, so the first problem it finds is usually the cause.</p>
-        <p><a href="https://github.com/ErizY/windows-support-toolkit">See the toolkit on GitHub</a></p>
-      </div>
-      <div class="net" id="net">
-        <p class="label" id="fault-label">Break something and see what it finds</p>
-        <div class="faults" id="faults" role="group" aria-labelledby="fault-label" hidden></div>
-        <ol class="path" id="path">
-          <li><b>Address</b><span>Wi-Fi: 192.168.1.20</span></li>
-          <li><b>Router</b><span>192.168.1.1 replied</span></li>
-          <li><b>Internet</b><span>Reached 1.1.1.1 on port 443</span></li>
-          <li><b>DNS</b><span>Found www.microsoft.com</span></li>
-        </ol>
-        <p class="advice" id="advice" role="status">All four checks pass.</p>
-      </div>
-    </div>
-    <div class="guides">
-      <div class="text">
-        <h3>IT Support Knowledge Base</h3>
-        <p>Twelve short guides to common Windows and Microsoft 365 problems. Each one starts with the questions to ask and says when to pass it on.</p>
-        <p><a href="https://github.com/ErizY/it-support-knowledge-base">Browse all the guides</a></p>
-      </div>
-      <ul>
-        <li><a href="https://github.com/ErizY/it-support-knowledge-base/blob/main/guides/no-internet.md">Connected, but no internet</a></li>
-        <li><a href="https://github.com/ErizY/it-support-knowledge-base/blob/main/guides/account-locked.md">The account is locked</a></li>
-        <li><a href="https://github.com/ErizY/it-support-knowledge-base/blob/main/guides/new-phone-mfa.md">New phone, and MFA no longer works</a></li>
-        <li><a href="https://github.com/ErizY/it-support-knowledge-base/blob/main/guides/phishing.md">A suspicious email</a></li>
-        <li><a href="https://github.com/ErizY/it-support-knowledge-base/blob/main/guides/printer-offline.md">The printer shows as offline</a></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="project twitch" data-nav="#work">
-    <div class="text">
-      <h2>Twitch statistics</h2>
-      <p>My final-year university project: a dashboard showing what people watch on Twitch. I cleaned the data, then built the charts in Streamlit.</p>
-      <p>It laid the foundations for the data work I have done since.</p>
-      <p><a href="https://erizy-twitch-statistics-final-year-project-home-12dsix.streamlit.app/">Open the dashboard</a> or <a href="https://github.com/ErizY/Twitch_statistics_Final_year_Project">see the code</a></p>
-    </div>
-    <figure>
-      <figcaption>Peak viewers by game, share of the top ten</figcaption>
-      <ol class="bars">
-        <li style="--v:24.1"><span>League of Legends</span><b>24.1%</b></li>
-        <li style="--v:13.1"><span>Minecraft</span><b>13.1%</b></li>
-        <li style="--v:12.9"><span>Counter-Strike: GO</span><b>12.9%</b></li>
-        <li style="--v:10.3"><span>Just Chatting</span><b>10.3%</b></li>
-        <li style="--v:9.18"><span>VALORANT</span><b>9.2%</b></li>
-        <li style="--v:7.96"><span>Dota 2</span><b>8.0%</b></li>
-        <li style="--v:7.85"><span>Fortnite</span><b>7.9%</b></li>
-        <li style="--v:5.57"><span>Grand Theft Auto V</span><b>5.6%</b></li>
-        <li style="--v:4.74"><span>Call of Duty: Warzone</span><b>4.7%</b></li>
-        <li style="--v:4.29"><span>Apex Legends</span><b>4.3%</b></li>
-      </ol>
-    </figure>
-  </section>
-
-  <section class="project" data-nav="#work">
-    <div class="text">
-      <h2>Python scripts</h2>
-      <p>More than twenty small programs: a sudoku solver, blackjack, Pong, a password generator, a currency converter, and the classic sorting and searching algorithms.</p>
-      <p>One of them is a number guessing game. This version runs in your browser.</p>
-      <p><a href="https://github.com/ErizY/Python_Fun_scripts">Browse the scripts on GitHub</a></p>
-    </div>
-    <div class="game" id="game" hidden>
-      <p id="say" role="status">Pick a number between 1 and 10.</p>
-      <div class="keys" id="keys" role="group" aria-label="Your guess"></div>
-      <p class="score"><span id="tries">0 guesses</span><span id="best">No best score yet</span><button id="again" type="button">New game</button></p>
-    </div>
-  </section>
-
-  <section id="background" class="background">
-    <h2>Background</h2>
-    <div class="cols">
-      <div>
-        <h3>Work</h3>
-        <ul>
-          <li><strong>IT Support</strong>Kurt Geiger, 2024 to now</li>
-          <li><strong>Data Scientist / Python Developer</strong>Alan McFetridge Photography, 2022</li>
-          <li><strong>Weekend IT Technician</strong>ASKI Charity, 2021 to 2022</li>
-          <li><strong>Volunteer Car Engineer and Mentor</strong>Robert Levy Foundation, 2018 to 2023</li>
-        </ul>
-      </div>
-      <div>
-        <h3>Education</h3>
-        <ul>
-          <li><strong>BSc Computing, 1:1</strong>University of Greenwich, 2018 to 2021</li>
-          <li><strong>Cyber Security, Level 1</strong>Twin Group, 2024</li>
-          <li><strong>Structured Cabling Fundamentals</strong>Udemy, 2023</li>
-        </ul>
-      </div>
-      <div>
-        <h3>Tools</h3>
-        <ul>
-          <li><strong>Microsoft 365 and identity</strong>Active Directory, Entra ID, Exchange, SharePoint, Intune</li>
-          <li><strong>Devices and networks</strong>Windows, macOS, Jamf, Cisco Meraki, VPN, VoIP</li>
-          <li><strong>Data</strong>Python, Pandas, Plotly, Streamlit, SQL, Excel</li>
-          <li><strong>Web</strong>HTML, CSS, some JavaScript</li>
-        </ul>
-      </div>
-    </div>
-  </section>
+<main id="main" class="home">
+  <p class="credit">The boreal forest in red, from <a href="projects.html#boreal">one of my projects</a>. Map: Alan McFetridge, Eriz Yusuf, Mohammed Mazy, European Space Agency and the Centre of Ecological Philosophy, © 2022.</p>
+  <div class="doors">
+    <a class="door green" href="support.html"><h2>IT support</h2><p>What I do at work, a toolkit that finds faults on Windows PCs, and guides that explain the fix.</p></a>
+    <a class="door red" href="projects.html"><h2>Projects</h2><p>Satellite maps, Twitch figures and a game you can play.</p></a>
+    <a class="door pale" href="about.html"><h2>About me</h2><p>My experience, education, tools and CV.</p></a>
+  </div>
 </main>
 
 <footer id="contact">
@@ -171,6 +53,6 @@
   <p class="mail"><a href="mailto:eriz.yusuf@outlook.com">eriz.yusuf@outlook.com</a></p>
   <p class="links"><a href="https://www.linkedin.com/in/erizyusuf/">LinkedIn</a><a href="https://github.com/ErizY">GitHub</a><a href="images/Eriz_Yusuf_CV.pdf?v=2026">CV (PDF)</a><a href="images/Eriz_Yusuf_CV_ES.pdf" hreflang="es" lang="es">CV en español (PDF)</a></p>
 </footer>
-<script src="assets/site.js?v=4"></script>
+<script src="assets/site.js?v=5"></script>
 </body>
 </html>

@@ -1,23 +1,6 @@
-// Highlight the section being read in the menu.
-(() => {
-  const links = [...document.querySelectorAll('nav a')];
-  const sections = [...document.querySelectorAll('main > section, footer')];
-  let queued = false;
-  const update = () => {
-    queued = false;
-    const atEnd = innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
-    let current = sections.filter(s => s.getBoundingClientRect().top < innerHeight * 0.4).pop();
-    if (atEnd) current = sections[sections.length - 1];
-    const hash = current && (current.dataset.nav || '#' + current.id);
-    links.forEach(a => a.hash === hash ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
-  };
-  addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(update); } }, { passive: true });
-  addEventListener('resize', update);
-  update();
-})();
-
 // Network check demo. The results match Test-NetworkHealth in the toolkit.
 (() => {
+  if (!document.getElementById('path')) return;
   const steps = [...document.querySelectorAll('#path li')];
   const ok = ['Wi-Fi: 192.168.1.20', '192.168.1.1 replied', 'Reached 1.1.1.1 on port 443', 'Found www.microsoft.com'];
   const bad = ['Wi-Fi: 169.254.10.4', '192.168.1.1 did not reply', 'Could not reach 1.1.1.1 on port 443', 'Could not find www.microsoft.com'];
@@ -52,6 +35,7 @@
 
 // Number guessing game, ported from number_guesser.py.
 (() => {
+  if (!document.getElementById('game')) return;
   const $ = id => document.getElementById(id), keys = $('keys');
   let target, tries, best;
   const count = n => n + (n === 1 ? ' guess' : ' guesses');
