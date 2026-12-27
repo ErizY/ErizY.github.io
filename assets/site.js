@@ -20,6 +20,26 @@
   fromAddress();
 })();
 
+// Home page: show one example ticket at a time.
+(() => {
+  const queue = document.getElementById('queue');
+  if (!queue) return;
+  const tickets = [...document.querySelectorAll('.ticket')];
+  const show = i => tickets.forEach((t, n) => {
+    t.hidden = n !== i;
+    queue.children[n].setAttribute('aria-pressed', n === i);
+  });
+  tickets.forEach((t, n) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = t.querySelector('h3').textContent.slice(1, -1);
+    b.onclick = () => show(n);
+    queue.append(b);
+  });
+  queue.hidden = false;
+  show(0);
+})();
+
 // Network check demo. The results match Test-NetworkHealth in the toolkit.
 (() => {
   if (!document.getElementById('path')) return;

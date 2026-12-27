@@ -1,9 +1,92 @@
 <!doctype html>
 <html lang="en-GB">
+<head>
 <meta charset="utf-8">
-<title>Eriz Yusuf</title>
-<meta name="robots" content="noindex">
-<script>location.replace('support-toolkit.html')</script>
-<meta http-equiv="refresh" content="0;url=support-toolkit.html">
-<p>This page has moved. <a href="support-toolkit.html">Go to the new page</a>.</p>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How I’d handle your ticket | Eriz Yusuf</title>
+<meta name="description" content="Pick a common IT problem and see how Eriz Yusuf would check it, fix it and decide when to pass it on.">
+<link rel="canonical" href="https://erizy.github.io/support.html">
+<meta property="og:title" content="How I’d handle your ticket | Eriz Yusuf">
+<meta property="og:description" content="Pick a common IT problem and see how Eriz Yusuf would check it, fix it and decide when to pass it on.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://erizy.github.io/support.html">
+<meta property="og:image" content="https://erizy.github.io/images/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#e6eeea">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%23c42a12' d='M0 0h8v8H0z'/%3E%3Cpath fill='%23fff' d='M2 1h4v1H3v1h2v1H3v2h3v1H2z'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css?v=10">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+  <a class="name" href="./">Eriz Yusuf</a>
+  <nav aria-label="Main">
+    <a href="about.html">About</a>
+    <a href="projects.html" aria-current="page">Projects</a>
+    <a href="cv.html">CV</a>
+  </nav>
+</header>
+<main id="main" class="project">
+<section class="desk">
+  <div class="wrap">
+    <div class="lead">
+      <p class="back"><a href="projects.html">All projects</a></p>
+      <h1>How I’d handle your ticket</h1>
+      <p>Pick a problem. The answers come from my support guides.</p>
+      <div class="queue" id="queue" role="group" aria-label="Example tickets" hidden></div>
+    </div>
+    <div class="tickets" id="tickets" aria-live="polite">
+      <article class="ticket" id="t0">
+        <h3>“My account keeps locking”</h3>
+        <dl>
+          <div><dt>Check first</dt><dd>Confirm who is asking, then see whether it’s locked, expired or just the wrong password. They look alike and need different fixes.</dd></div>
+          <div><dt>Fix it</dt><dd>Unlock it, then find whatever is still using the old password: a phone’s email, saved passwords, a mapped drive or a scheduled task.</dd></div>
+          <div><dt>Pass it on if</dt><dd>Several accounts lock at once. That could be an attack, so it goes to security straight away.</dd></div>
+        </dl>
+        <p><a href="https://github.com/ErizY/it-support-knowledge-base/blob/main/guides/account-locked.md">Read the full guide</a></p>
+      </article><article class="ticket" id="t1">
+        <h3>“I’m connected but nothing loads”</h3>
+        <dl>
+          <div><dt>Check first</dt><dd>Is it one website, one PC or everyone? If it’s everyone, start with the router and the provider.</dd></div>
+          <div><dt>Fix it</dt><dd>Test outwards from the PC: its address, the router, the internet, then DNS. The first test to fail shows where the problem is.</dd></div>
+          <div><dt>Pass it on if</dt><dd>More than one person on the network has it, or it comes back within a day.</dd></div>
+        </dl>
+        <p><a href="https://github.com/ErizY/it-support-knowledge-base/blob/main/guides/no-internet.md">Read the full guide</a></p>
+      </article><article class="ticket" id="t2">
+        <h3>“The printer says it’s offline”</h3>
+        <dl>
+          <div><dt>Check first</dt><dd>Can anyone else print to it? If they can’t, the fault is the printer or the network, not this PC.</dd></div>
+          <div><dt>Fix it</dt><dd>Compare the address on the printer’s own menu with the one Windows has saved. If they differ, remove the printer and add it again.</dd></div>
+          <div><dt>Pass it on if</dt><dd>Nobody can print, or the printer’s address keeps changing and needs reserving.</dd></div>
+        </dl>
+        <p><a href="https://github.com/ErizY/it-support-knowledge-base/blob/main/guides/printer-offline.md">Read the full guide</a></p>
+      </article><article class="ticket" id="t3">
+        <h3>“Is this email real?”</h3>
+        <dl>
+          <div><dt>Check first</dt><dd>Did they click, open anything, type a password or share bank details? I thank them for reporting it, because people who feel blamed stop.</dd></div>
+          <div><dt>Fix it</dt><dd>If they typed a password: change it from a different device, sign the account out everywhere, then check for new MFA methods and email rules.</dd></div>
+          <div><dt>Pass it on if</dt><dd>They clicked, typed or paid. Speed matters more than being certain.</dd></div>
+        </dl>
+        <p><a href="https://github.com/ErizY/it-support-knowledge-base/blob/main/guides/phishing.md">Read the full guide</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+<div class="wrap story">
+  <section>
+    <h2>More guides</h2>
+    <p>There are twelve in my <a href="https://github.com/ErizY/it-support-knowledge-base">IT Support Knowledge Base</a>, covering common Windows and Microsoft 365 problems.</p>
+  </section>
+</div>
+<p class="wrap next"><a href="support-toolkit.html"><span>Next</span> Windows Support Toolkit</a></p>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <p class="mail"><a href="mailto:eriz.yusuf@outlook.com">eriz.yusuf@outlook.com</a></p>
+    <p class="links"><a href="https://www.linkedin.com/in/erizyusuf/">LinkedIn</a><a href="https://github.com/ErizY">GitHub</a></p>
+  </div>
+</footer>
+<script src="assets/site.js?v=10"></script>
+</body>
 </html>
